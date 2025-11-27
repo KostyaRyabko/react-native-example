@@ -1,0 +1,72 @@
+variables:
+  REPO_ROOT_DIR_DEV: /opt/cot-app-dev
+  REPO_ROOT_DIR_QA: /opt/cot-app-qa
+  REPO_ROOT_DIR_STG: /opt/cot-app-stage
+
+image: node:20
+
+stages:
+  - app-update-dev
+  - app-update-qa
+  - app-build-stage
+
+
+.scripts:
+  git-checkout: &git-checkout
+    - echo -e "\e[31m================ GIT UPDATE ================\e[0m"
+    - cd $REPO_ROOT_DIR
+    - git reset --hard #remove some updated files that persist in repo
+    - git pull
+    - git checkout $CI_COMMIT_BRANCH 
+    - git log -1 --decorate
+    - yarn install
+
+  git-checkout-dev:
+  - export REPO_ROOT_DIR=$REPO_ROOT_DIR_DEV
+  - *git-checkout
+
+  git-checkout-qa:
+    - export REPO_ROOT_DIR=$REPO_ROOT_DIR_QA
+    - *git-checkout
+
+  git-checkout-stage:
+    - export REPO_ROOT_DIR=$REPO_ROOT_DIR_STG
+    - *git-checkout
+    
+  app-update-expo:
+    - eas update --auto
+  app-build-expo:
+    - eas build --platform all --non-interactive --no-wait
+
+app-update-dev:
+  stage: app-update-dev
+  script:
+    - !reference [.scripts, git-checkout-dev]
+    - !reference [.scripts, app-update-expo]
+  only:
+    - develop
+  tags: 
+    - dev-cot-app
+
+app-update-qa:
+  stage: app-update-qa
+  script:
+    - !reference [.scripts, git-checkout-qa]
+    - !reference [.scripts, app-update-expo]
+  only:
+    - qa
+  tags: 
+    - dev-cot-app
+  when: manual
+
+app-build-stage:
+  stage: app-build-stage
+  script:
+    - !reference [.scripts, git-checkout-stage]
+    - !reference [.scripts, app-update-expo]
+    - !reference [.scripts, app-build-expo]
+  only:
+    - master
+  tags: 
+    - dev-cot-app
+  when: manual

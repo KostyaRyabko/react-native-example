@@ -1,0 +1,169 @@
+const DEV_URL = 'https://cot-admin.dev.develit.se/api.php?comp=App/';
+const DEV_GREEN_URL = 'https://cot-admin-green.dev.develit.se/api.php?comp=App/';
+const DEV_STAGE_URL = 'https://cot-admin.stg4.develit.se/api.php?comp=App/';
+const DEV_QA_URL = 'https://cot-admin.qa.develit.se/api.php?comp=App/';
+const PROD_URL = 'https://bel.alegor.se/api.php?comp=App/';
+
+export const DEV_API_KEY = '123456';
+export const PROD_API_KEY = '123456';
+
+export const API_URL = {
+  dev: DEV_URL,
+  dev_green: DEV_GREEN_URL,
+  stage: DEV_STAGE_URL,
+  qa: DEV_QA_URL,
+  prod: PROD_URL,
+};
+
+export const API_KEY = {
+  dev: DEV_API_KEY,
+  dev_green: DEV_API_KEY,
+  qa: DEV_API_KEY,
+  stage: DEV_API_KEY,
+  prod: PROD_API_KEY,
+};
+
+export const GOOGLE_API_URL = 'https://maps.googleapis.com/maps/api/';
+export const GOOGLE_API_KEY = 'AIzaSyAHrpEbVUvPtIUWP1dY5k-kND_TDsk1_WE';
+
+export const SET_APP_ERROR = 'SET_APP_ERROR';
+export const SET_LOADING_VISIBLE = 'SET_LOADING_VISIBLE';
+export const SET_SUCCESS_VISIBLE = 'SET_SUCCESS_VISIBLE';
+export const SET_ENABLE_NOTIFICATION = 'SET_ENABLE_NOTIFICATION';
+export const SET_LOADING_RESORT = 'SET_LOADING_RESORT';
+
+export const AUTH_REQUEST = 'AUTH_REQUEST';
+export const AUTH_SUCCESS = 'AUTH_SUCCESS';
+export const AUTH_SET_TOKEN = 'AUTH_SET_TOKEN';
+export const AUTH_SET_USER = 'AUTH_SET_USER';
+export const AUTH_FAIL = 'AUTH_FAIL';
+export const AUTH_START_LOGOUT = 'AUTH_START_LOGOUT';
+export const AUTH_LOGOUT = 'AUTH_LOGOUT';
+export const AUTH_GET_INFO = 'AUTH_GET_INFO';
+export const AUTH_UPDATE_INFO = 'AUTH_UPDATE_INFO';
+
+export const RESET_PASSWORD = 'RESET_PASSWORD';
+export const SUCCESS_RESET_PASSWORD = 'SUCCESS_RESET_PASSWORD';
+
+export const SEARCH_ITEM = 'SEARCH_ITEM';
+export const SET_SEARCH_RESULT = 'SET_SEARCH_RESULT';
+
+export const SEARCH_STOCKS = 'SEARCH_STOCKS';
+export const SET_STOCKS = 'SET_STOCKS';
+
+export const ITEM_ACTION = 'ITEM_ACTION';
+
+export const SEARCH_OBJECTS = 'SEARCH_OBJECTS';
+export const OBJECT_SEARCH = 'OBJECT_SEARCH';
+export const SET_OBJECTS = 'SET_OBJECTS';
+
+export const SET_ACTION_CONFIRMATION_VISIBLE =
+  'SET_ACTION_CONFIRMATION_VISIBLE';
+export const SET_SCAN_CODE_VISIBLE = 'SET_SCAN_CODE_VISIBLE';
+export const SET_SCAN_CODE_DATA = 'SET_SCAN_CODE_DATA';
+
+export const SET_SCANNED_DATA = 'SET_SCANNED_DATA';
+
+export const SET_SCAN_CODE = 'SET_SCAN_CODE';
+export const SET_BAR_CODE = 'SET_BAR_CODE';
+export const SEARCH_QR_CODE = 'SEARCH_QR_CODE';
+export const SEARCH_QR_INVENT_CODE = 'SEARCH_QR_INVENT_CODE';
+
+export const SET_ORDER_LIST = 'SET_ORDER_LIST';
+export const GET_ORDER_LIST = 'GET_ORDER_LIST';
+
+export const SET_SHIPPING_LIST = 'SET_SHIPPING_LIST';
+export const GET_SHIPPING_LIST = 'GET_SHIPPING_LIST';
+
+export const GET_ORDER_INFO = 'GET_ORDER_INFO';
+export const SET_ORDER_INFO = 'SET_ORDER_INFO';
+export const UPDATE_ORDER_DATA = 'UPDATE_ORDER_DATA';
+export const SAVE_ORDER = 'SAVE_ORDER';
+
+export const GET_HISTORY_ORDER = 'GET_HISTORY_ORDER';
+export const SET_HISTORY_ORDER = 'SET_HISTORY_ORDER';
+
+export const CONFIRM_ORDER = 'CONFIRM_ORDER';
+
+export const SET_DRIVER_LIST = 'SET_DRIVER_LIST';
+export const GET_DRIVER_LIST = 'GET_DRIVER_LIST';
+export const SET_BASE = 'SET_BASE';
+export const DRIVER_UPDATE_BASE = 'DRIVER_UPDATE_BASE';
+export const DRIVER_PICK = 'DRIVER_PICK';
+export const DRIVER_PICK_RETURN = 'DRIVER_PICK_RETURN';
+export const DRIVER_UNPICK = 'DRIVER_UNPICK';
+export const DRIVER_DELIVER = 'DRIVER_DELIVER';
+export const DRIVER_DELIVER2V = 'DRIVER_DELIVER2V';
+export const DRIVER_CANCEL = 'DRIVER_CANCEL';
+export const DELIVER_RECEIVED = 'DELIVER_RECEIVED';
+export const DELIVER_RECEIVED_BY_STOCK = 'DELIVER_RECEIVED_BY_STOCK';
+export const DELIVER_RECEIVED_BY_PERSONAL = 'DELIVER_RECEIVED_BY_PERSONAL';
+export const GET_DRIVER_DELIVERED = 'GET_DRIVER_DELIVERED';
+export const SET_DRIVER_DELIVERED = 'SET_DRIVER_DELIVERED';
+export const CHANGE_DELIVERY_DATE = 'CHANGE_DELIVERY_DATE';
+export const GET_DRIVER_ORDERS = 'GET_DRIVER_ORDERS';
+export const SET_DRIVER_ORDERS = 'SET_DRIVER_ORDERS';
+export const RETURN_TO_READY = 'RETURN_TO_READY';
+export const DRIVER_RESORT = 'DRIVER_RESORT';
+
+export const SET_BASE_MODAL_VISIBLE = 'SET_BASE_MODAL_VISIBLE';
+export const SET_ORDER_PIKED_MODAL_VISIBLE = 'SET_ORDER_PIKED_MODAL_VISIBLE';
+
+export const GET_SELLER_LIST = 'GET_SELLER_LIST';
+export const SET_SELLER_LIST = 'SET_SELLER_LIST';
+export const SELLER_APPROVE = 'SELLER_APPROVE';
+export const SELLER_CANCEL = 'SELLER_CANCEL';
+export const GET_SELLER_ORDER_SEARCH_ITEMS = 'GET_SELLER_ORDER_SEARCH_ITEMS';
+export const SET_SELLER_ORDER_SEARCH_ITEMS = 'SET_SELLER_ORDER_SEARCH_ITEMS';
+export const GET_SELLER_CUSTOMERS = 'GET_SELLER_CUSTOMERS';
+export const SET_SELLER_CUSTOMERS = 'SET_SELLER_CUSTOMERS';
+export const SELLER_SAVE_ORDER = 'SELLER_SAVE_ORDER';
+export const SELLER_UPDATE_ORDER_ITEMS = 'SELLER_UPDATE_ORDER_ITEMS';
+export const SET_CURRENT_STOCK_SCREEN = 'SET_CURRENT_STOCK_SCREEN';
+export const GET_CONTACTS = 'GET_CONTACTS';
+export const SET_CONTACTS = 'SET_CONTACTS';
+
+export const SET_QRCODE_CART_ITEM = 'search/SET_QRCODE_CART_ITEM';
+export const CLEAR_QRCODE_CART_ITEMS = 'search/CLEAR_QRCODE_CART_ITEMS';
+export const UPDATE_ITEM_AMOUNT = 'search/UPDATE_ITEM_AMOUNT';
+
+export const REOPEN_ORDER = 'order/REOPEN_ORDER';
+export const UPDATE_REOPENED_ORDER = 'order/UPDATE_REOPENED_ORDER';
+export const GET_ORDERS_DELIVERED = 'order/GET_ORDERS_DELIVERED';
+export const SET_ORDERS_DELIVERED = 'order/SET_ORDERS_DELIVERED';
+
+export const SET_INVENT_ITEM = 'search/SET_INVENT_ITEM';
+export const UPDATE_INVENT_ITEM = 'search/UPDATE_INVENT_ITEM';
+export const CLEAR_INVENT_ITEM = 'search/CLEAR_INVENT_ITEM';
+
+export const GET_CAR_LIST = 'GET_CAR_LIST';
+export const GET_GARAGES_LIST = 'GET_GARAGES_LIST';
+export const PRIMARY_CAR = 'PRIMARY_CAR';
+export const GET_CAR = 'GET_CAR';
+export const PARK_CAR = 'PARK_CAR';
+export const DRIVER_HISTORY = 'DRIVER_HISTORY';
+export const ORDER_HISTORY = 'ORDER_HISTORY';
+export const GET_CAR_DRIVER_LIST = 'GET_CAR_DRIVER_LIST';
+export const CAR_CHANGE_DRIVER = 'CAR_CHANGE_DRIVER';
+export const CAR_GET_HISTORY = 'CAR_GET_HISTORY';
+
+export const SET_CAR_LIST = 'SET_CAR_LIST';
+export const SET_GARAGES_LIST = 'SET_GARAGES_LIST';
+export const SET_DRIVER_HISTORY = 'SET_DRIVER_HISTORY';
+export const SET_ORDER_HISTORY = 'SET_ORDER_HISTORY';
+export const SET_CAR_DRIVER_LIST = 'SET_CAR_DRIVER_LIST';
+export const SET_CAR_HISTORY = 'SET_CAR_HISTORY';
+export const GET_TRANSFERS_LIST = 'GET_TRANSFERS_LIST';
+export const SET_TRANSFERS_LIST = 'SET_TRANSFERS_LIST';
+export const GET_TRANSFERS_INFO = 'GET_TRANSFERS_INFO';
+export const SET_CLOTHES_INFO = 'SET_CLOTHES_INFO';
+export const CONFIRM_TRANSFER = 'CONFIRM_TRANSFER';
+export const GET_CLOTHES_LIST = 'GET_CLOTHES_LIST';
+export const SET_CLOTHES_LIST = 'SET_CLOTHES_LIST';
+export const CONFIRM_CLOTHES = 'CONFIRM_CLOTHES';
+export const CONFIRM_TO_PICKING = 'CONFIRM_TO_PICKING';
+export const MOVE_CLOTH_ORDER_TO_READY = 'MOVE_CLOTH_ORDER_TO_READY';
+export const SAVE_CLOTH_ORDER = 'SAVE_CLOTH_ORDER';
+export const RETURN_TO_PICKING = 'RETURN_TO_PICKING';
+export const GET_SHELFS_LIST = 'GET_SHELFS_LIST';
+export const SET_SHELFS_LIST = 'SET_SHELFS_LIST';

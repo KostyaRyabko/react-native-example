@@ -1,0 +1,336 @@
+import {StyleSheet, Dimensions, useWindowDimensions, Platform} from 'react-native';
+import Constants from 'expo-constants';
+import { Colors, Typography } from '../../styles';
+
+const { statusBarHeight } = Constants;
+
+export const orderStyle = () => {
+  const { width, height } = useWindowDimensions();
+  const selectStyles = StyleSheet.create({
+    wrapper: {
+      marginBottom: 0,
+      flexWrap: 'wrap',
+    },
+    inputIOS: {
+      borderWidth: 0,
+      height: 30,
+      lineHeight: 16,
+      paddingLeft: 0,
+      paddingTop: 3,
+      width: width - 100,
+      ...Typography.interRegular,
+      color: Colors.black,
+      fontSize: 11,
+    },
+    inputAndroid: {
+      borderWidth: 0,
+      height: 30,
+      lineHeight: 16,
+      paddingLeft: 0,
+      paddingTop: 3,
+      marginTop: 6,
+      width: width - 100,
+      ...Typography.interRegular,
+      color: Colors.black,
+      fontSize: 11,
+    },
+    viewContainer: {
+      height: 30,
+    },
+    placeholder: {
+      color: Colors.red,
+      flexWrap: 'wrap',
+    },
+  });
+
+  const selectToolStyles = StyleSheet.create({
+    wrapper: {
+      marginBottom: 0,
+      flexWrap: 'wrap',
+    },
+    inputIOS: {
+      borderWidth: 0,
+      height: 30,
+      lineHeight: 16,
+      paddingLeft: 0,
+      paddingTop: 3,
+      width: width - 120,
+      ...Typography.interRegular,
+      color: Colors.black,
+      fontSize: 11,
+    },
+    inputAndroid: {
+      borderWidth: 0,
+      height: 30,
+      lineHeight: 16,
+      paddingLeft: 0,
+      paddingTop: 3,
+      width: width - 120,
+      ...Typography.interRegular,
+      color: Colors.black,
+      fontSize: 11,
+    },
+    viewContainer: {
+      height: 30,
+    },
+    placeholder: {
+      color: Colors.red,
+      flexWrap: 'wrap',
+    },
+  });
+
+  const selectDeliverReceivedStyles = StyleSheet.create({
+    wrapper: {
+      marginBottom: 0,
+      flexWrap: 'wrap',
+    },
+    inputIOS: {
+      borderWidth: 0,
+      height: 30,
+      paddingLeft: 0,
+      paddingTop: 3,
+      width: Platform.OS === 'ios' && width > height ? width - 140 : width - 40,
+      ...Typography.interRegular,
+      color: Colors.black,
+      fontSize: 14,
+    },
+    inputAndroid: {
+      borderWidth: 0,
+      height: 30,
+      paddingLeft: 0,
+      paddingTop: 3,
+      width: Platform.OS === 'ios' && width > height ? width - 140 : width - 40,
+      ...Typography.interRegular,
+      color: Colors.black,
+      fontSize: 14,
+    },
+    viewContainer: {
+      height: 30,
+    },
+    placeholder: {
+      color: Colors.red,
+      flexWrap: 'wrap',
+    },
+  });
+
+  const textInputStyles = StyleSheet.create({
+    input: {
+      marginBottom: 0,
+      paddingHorizontal: 10,
+      paddingVertical: 2,
+      paddingRight: 12,
+      textAlign: 'center',
+      backgroundColor: Colors.bgOpacity,
+    },
+    wrapper: {
+      marginBottom: 0,
+    },
+  });
+
+  const styles = StyleSheet.create({
+    container: {
+      flex: 1,
+      alignItems: 'flex-start',
+      justifyContent: 'space-between',
+      flexDirection: 'column',
+      backgroundColor: Colors.white,
+      paddingTop: statusBarHeight + 10,
+    },
+    headerNav: {
+      width: Platform.OS === 'ios' && width > height ? width - 140 : width - 40,
+      flexDirection: 'row',
+      justifyContent: 'space-between',
+      marginBottom: 20,
+      marginTop: 2,
+      marginHorizontal: 20,
+    },
+    headerBtn: {
+      borderWidth: 1,
+      borderColor: Colors.lightGray,
+      paddingHorizontal: 10,
+      paddingVertical: 4,
+      borderRadius: 8,
+      padding: 35
+    },
+    headerBar: {
+      flexDirection: 'row',
+      justifyContent: 'space-between',
+      marginHorizontal: 20,
+      width: Platform.OS === 'ios' && width > height ? width - 140 : width - 40,
+      marginBottom: 20,
+    },
+    headerInfo: {
+      flexDirection: 'row',
+      justifyContent: 'space-between',
+      alignItems: 'center',
+      marginHorizontal: 20,
+      marginBottom: 15,
+    },
+    headerSteps: {
+      flexDirection: 'row',
+    },
+    headerStep: {
+      flexDirection: 'row',
+      justifyContent: 'center',
+      alignItems: 'center',
+      borderWidth: 1,
+      borderColor: Colors.darkGray,
+      borderRadius: 25,
+      height: 30,
+      width: 30,
+    },
+    headerStepText: {
+      ...Typography.interRegular,
+      color: Colors.black,
+      fontSize: 14,
+      lineHeight: 16,
+      textAlign: 'center',
+    },
+    headerTitle: {
+      ...Typography.interMedium,
+      color: Colors.black,
+      fontSize: 20,
+      lineHeight: 29,
+    },
+    objectData: {
+      width: width - 110,
+    },
+    list: {
+      marginBottom: 60,
+    },
+    content: {
+      marginHorizontal: 20,
+    },
+    descWrapper: {
+      borderWidth: 1,
+      borderColor: Colors.darkGray,
+      padding: 10,
+      borderRadius: 8,
+      marginBottom: 15,
+    },
+    desc: {
+      ...Typography.interRegular,
+      color: Colors.black,
+      fontSize: 14,
+    },
+    objectTitle: {
+      ...Typography.interRegular,
+      color: Colors.black,
+      fontSize: 14,
+    },
+    customerName: {
+      ...Typography.interRegular,
+      color: Colors.black,
+      fontSize: 12,
+    },
+    subTitle: {
+      ...Typography.interMedium,
+      color: Colors.black,
+      fontSize: 16,
+      marginBottom: 10,
+    },
+    toolItem: {
+      flexDirection: 'row',
+      justifyContent: 'space-between',
+      alignItems: 'center',
+      padding: 12,
+      backgroundColor: Colors.grayBg,
+      borderRadius: 8,
+      marginBottom: 15,
+    },
+    toolItemSwipe: {
+      flexDirection: 'row',
+      justifyContent: 'space-between',
+      alignItems: 'center',
+      padding: 12,
+      backgroundColor: Colors.grayBg,
+      borderRadius: 8,
+      marginBottom: 15,
+      width: width * 0.9,
+    },
+    swipeItem: {
+      width: 330,
+      flex: 1,
+      marginLeft: 20,
+      borderRadius: 5,
+      marginBottom: 15
+    },
+    iconWrapper: {
+      borderWidth: 1,
+      borderColor: Colors.darkGray,
+      borderRadius: 25,
+      width: 30,
+      height: 30,
+      justifyContent: 'center',
+      alignItems: 'center',
+      marginRight: 10,
+    },
+    toolData: {
+      flexDirection: 'row',
+      alignItems: 'center',
+    },
+    toolInfo: {
+      width: width - 180,
+    },
+    toolName: {
+      width: width - 180,
+      flexWrap: 'wrap',
+      marginBottom: 1,
+    },
+    itemTitle: {
+      ...Typography.interRegular,
+      color: Colors.black,
+      fontSize: 14,
+      marginBottom: 15,
+    },
+    itemWidth: {
+      paddingVertical: 20,
+      width,
+    },
+    toolLink: {
+      ...Typography.interRegular,
+      color: Colors.red,
+      fontSize: 12,
+    },
+    materialInfo: {
+      flexDirection: 'column',
+    },
+    btnConfirm: {
+      width: width - 140,
+    },
+    btnReopen: {
+      width: Platform.OS === 'ios' && width > height ? width - 140 : width - 40,
+    },
+    checkboxWrapper: {
+      marginRight: 0,
+      height: 45,
+      alignItems: 'center',
+    },
+    checkbox: {
+      marginRight: 6,
+    },
+    footerAction: {
+      flexDirection: 'row',
+      justifyContent: 'space-between',
+      marginTop: 30,
+    },
+    listIcon: {
+      alignItems: 'center',
+      justifyContent: 'center',
+    },
+    countInfo: {
+      ...Typography.interRegular,
+      color: Colors.black,
+      fontSize: 12,
+      marginRight: 10,
+    },
+    button: {
+      marginTop: 40,
+      marginBottom: 20,
+      backgroundColor: Colors.primaryAccent,
+      fontSize: 20,
+    },
+  });
+
+  return { styles, selectToolStyles, textInputStyles, selectStyles, selectDeliverReceivedStyles };
+}

@@ -1,0 +1,104 @@
+{
+  "expo": {
+    "name": "example",
+    "slug": "example-app",
+    "owner": "owner",
+    "version": "1.22.2",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "scheme": "owner",
+    "androidStatusBar": {
+      "translucent": true
+    },
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0,
+      "url": ""
+    },
+    "notification": {
+      "icon": "./assets/ic_stat_icon.png",
+      "color": "#4a6671"
+    },
+    "jsEngine": "hermes",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Camera permission for stock items scanning (qr code) and delivery picture attachment",
+        "NSPhotoLibraryUsageDescription": "This app requires access to the photo library. In addition to taking photos, you can upload photos from the gallery"
+      }
+    },
+    "android": {
+      "versionCode": 58,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#4a6671"
+      },
+      "package": "",
+      "useNextNotificationsApi": true,
+      "googleServicesFile": "./google-services.json",
+      "config": {
+        "googleMaps": {
+          "apiKey": ""
+        }
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_NETWORK_STATE",
+        "ACCESS_WIFI_STATE",
+        "CAMERA",
+        "CAMERA_ROLL",
+        "FOREGROUND_SERVICE",
+        "INTERNET",
+        "READ_APP_BADGE",
+        "READ_EXTERNAL_STORAGE",
+        "READ_INTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_PHONE_STATE",
+        "RECEIVE_BOOT_COMPLETED",
+        "BADGE_COUNT_READ",
+        "BADGE_COUNT_WRITE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": ""
+      },
+      "bugsnag": {
+        "apiKey": ""
+      }
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "This app requires access to the photo library. In addition to taking photos, you can upload photos from the gallery"
+        }
+      ],
+      "expo-font",
+      "expo-secure-store"
+    ],
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    }
+  }
+}
